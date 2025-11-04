@@ -4,6 +4,8 @@ pytestmark = [pytest.mark.unit]
 from pydantic import ValidationError
 from models.state import State, Paper, Passage, Score
 
+pytest.skip("moved to tests/unit/test_state_model.py", allow_module_level=True)
+
 
 def test_state_creation():
     """Tests basic State object creation with new optimized fields."""
